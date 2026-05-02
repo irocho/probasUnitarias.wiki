@@ -5,6 +5,7 @@ Queremos aprender a facer Testing,ou sexa, probar que o noso código funciona co
 ## Chuletas
 
 Queda aquí recollido o que temos no [blog](https://irocho.wordpress.com/tag/junit/)
+
 [Infraestrutura necesaria](https://github.com/irocho/probasUnitarias/wiki/Paso-0:-o-que-necesito)
 
 1. [Como montar un proxecto Maven](https://github.com/irocho/probasUnitarias/wiki/Paso-1:-Preparaci%C3%B3n-proxecto-Maven-en-VSCode)
