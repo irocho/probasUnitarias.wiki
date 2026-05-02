@@ -4,8 +4,6 @@
 
 ou sexa, probar que o noso código funciona como esperamos.
 
-[Lembrade que as nosas tarefas están en i-rochiño](https://irocho.wordpress.com/tag/junit/)
-
 ### Chuletas
 
 Queda aquí recollido o que temos no [blog](https://irocho.wordpress.com/tag/junit/)
