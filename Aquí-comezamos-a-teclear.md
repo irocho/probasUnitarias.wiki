@@ -8,7 +8,7 @@ ou sexa, probar que o noso código funciona como esperamos.
 
 Queda aquí recollido o que temos no [blog](https://irocho.wordpress.com/tag/junit/)
 
-1. [Como montar o proxecto Maven](https://github.com/irocho/probasUnitarias/wiki/Preparaci%C3%B3n-proxecto-Maven)
+1. [Como montar un proxecto Maven](https://github.com/irocho/probasUnitarias/wiki/Preparaci%C3%B3n-proxecto-Maven)
 
-1. [Como executar as probas](https://github.com/irocho/probasUnitarias/wiki/Executar-o-test)
+1. [Como executar probas](https://github.com/irocho/probasUnitarias/wiki/Executar-o-test)
 
