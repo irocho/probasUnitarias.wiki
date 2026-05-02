@@ -1,7 +1,3 @@
-<img width="128" height="35" alt="logoPK" src="https://github.com/user-attachments/assets/49138b41-9b32-4f00-b7f0-71daff6742c4" />
-
-
-
 No Explorador  de VSCode no botón da dereita _Maven/New Project.._
 
 <img width="669" height="500" alt="1new" src="https://github.com/user-attachments/assets/79570187-6c0d-48ca-86dc-3f3f8a716e28" />
