@@ -10,5 +10,5 @@ Queda aquí recollido o que temos no [blog](https://irocho.wordpress.com/tag/jun
 
 1. [Como montar un proxecto Maven](https://github.com/irocho/probasUnitarias/wiki/Paso-1:-Preparaci%C3%B3n-proxecto-Maven-en-VSCode)
 
-1. [Como executar probas](https://github.com/irocho/probasUnitarias/wiki/Paso2:-Executar-un-test-en-VSCode)
+1. [Como executar probas](https://github.com/irocho/probasUnitarias/wiki/Paso-2:-Executar-un-test-en-VSCode)
 
