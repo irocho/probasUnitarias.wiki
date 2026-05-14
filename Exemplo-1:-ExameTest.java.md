@@ -7,8 +7,8 @@ import com.contornos.Exame;
 public class ExameTest {
     @Test
     public void testSobresaliente() {
-        Exame exame = new Exame("Ana", 9.5);
-        assertEquals("Sobresaliente", exame.calcularResultado());
+        Exame exameAna = new Exame("Ana", 9.5);
+        assertEquals("Sobresaliente", exameAna.calcularResultado());
     }
 
     @Test
@@ -19,20 +19,20 @@ public class ExameTest {
 
     @Test
     public void testAprobado() {
-        Exame exame = new Exame("Laura", 6.0);
-        assertEquals("Aprobado", exame.calcularResultado());
+        Exame examePedro = new Exame("Laura", 6.0);
+        assertEquals("Aprobado", examePedro.calcularResultado());
     }
 
     @Test
     public void testSuspenso() {
-        Exame exame = new Exame("Marcos", 3.0);
-        assertEquals("Suspenso", exame.calcularResultado());
+        Exame exameMarcos = new Exame("Marcos", 3.0);
+        assertEquals("Suspenso", exameMarcos.calcularResultado());
     }
 
     @Test
     public void testNotaLimite() {
-        Exame exame = new Exame("Sara", 5.0);
-        assertEquals("Aprobado", exame.calcularResultado());
+        Exame exameSara = new Exame("Sara", 5.0);
+        assertEquals("Aprobado", exameSara.calcularResultado());
     }
 }
 ```
